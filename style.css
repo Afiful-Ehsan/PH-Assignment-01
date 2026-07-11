@@ -215,7 +215,7 @@ ul{
     list-style:none;
 }
 
-ul li{
+.pricing ul li{
     margin-bottom:18px;
     font-size:18px;
     color:#4b5563;
@@ -223,11 +223,11 @@ ul li{
     padding-left:20px;
 }
 
-.darkcard ul li{
+.pricing .carddark ul li{
     color:#d1d5db;
 }
 
-ul li::before{
+.pricing ul li::before{
     content:"•";
     color:#2563eb;
     position:absolute;
